@@ -1,0 +1,8 @@
+{
+  "name": "Remix1 سامانه تولید محتوا و استودیو ایکس",
+  "description": "استودیوی جامع تولید محتوای ایکس، با فشرده شدن پنل های داشبورد",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
